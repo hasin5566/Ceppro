@@ -1,0 +1,15 @@
+{
+  "owner_password": "change-this-password",
+  "ai_base_url": "https://api.openai.com/v1",
+  "ai_api_key": "",
+  "ai_model": "gpt-4o-mini",
+  "job_feeds": [
+    {"name":"Remote OK RSS","url":"https://remoteok.com/remote-jobs.rss","enabled":false},
+    {"name":"We Work Remotely RSS","url":"https://weworkremotely.com/categories/remote-programming-jobs.rss","enabled":false}
+  ],
+  "minimum_budget_usd": 25,
+  "auto_scan_minutes": 0,
+  "auto_proposal": false,
+  "auto_execute": false,
+  "currency": "USD"
+}
